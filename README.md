@@ -2,6 +2,8 @@
 
 WePay / ClicToPay hosted checkout for WooCommerce (server-side invoice signing).
 
+**Author:** [Dridi Hatem](https://dawebcompany.tn) · [dridihatem@gmail.com](mailto:dridihatem@gmail.com) · [dawebcompany.tn](https://dawebcompany.tn)
+
 **Repository:** [github.com/dridihatem/wepay-woocommerce](https://github.com/dridihatem/wepay-woocommerce)
 
 ## Install

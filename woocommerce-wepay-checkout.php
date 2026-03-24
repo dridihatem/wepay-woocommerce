@@ -1,9 +1,11 @@
 <?php
 /**
  * Plugin Name: WEPAY Checkout (ClicToPay)
+ * Plugin URI: https://dawebcompany.tn
  * Description: Redirect checkout for WePay / ClicToPay Invoice API. Server-side signing only.
  * Version: 1.0.0
- * Author: Merchant Integration
+ * Author: Dridi Hatem
+ * Author URI: https://dawebcompany.tn
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * WC requires at least: 5.0
